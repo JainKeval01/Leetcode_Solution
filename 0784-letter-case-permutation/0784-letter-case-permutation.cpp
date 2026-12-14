@@ -10,15 +10,11 @@ public:
             letterCase(s, i + 1, ans);
         } 
         else {
-            string lower = s;
-            lower[i] = tolower(s[i]);
+            s[i]=tolower(s[i]);
+            letterCase(s, i + 1, ans);
 
-            letterCase(lower, i + 1, ans);
-
-            string upper = s;
-            upper[i] = toupper(s[i]);
-
-            letterCase(upper, i + 1, ans);
+            s[i]=toupper(s[i]);
+            letterCase(s, i + 1, ans);
         }
     }
 
