@@ -40,8 +40,8 @@ class Solution {
             temp[k++] = nums[j++];
         }
 
-        for (int x = 0; x < temp.length; x++) {
-            nums[left + x] = temp[x];
+        for (int x = left; x <= right; x++) {
+            nums[x] = temp[x-left];
         }
     }
 }
