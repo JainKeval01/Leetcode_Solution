@@ -2,7 +2,7 @@
 class Solution {
 
     public void solve(String s, List<List<String>> ans,
-                      List<String> temp, int idx) {
+            List<String> temp, int idx) {
 
         if (idx == s.length()) {
             ans.add(new ArrayList<>(temp));
